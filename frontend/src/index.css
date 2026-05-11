@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme{
+
+   
+    
+    /* Navigation Bar Colors */
+    --navbar-bg: #0A2540;
+    --navbar-text: #FFFFFF;
+    --navbar-active: #FF8C00;
+    --navbar-hover: #1F3C88;
+    --navbar-border: #1C3A5F;
+    
+    /* Primary Brand Colors */
+    --brand-primary: #007BFF;
+    --brand-secondary: #FF8C00;
+    --brand-success: #2ECC71;
+    --brand-warning: #E74C3C;
+    
+    /* Primary Button Colors */
+    --button-primary-bg: #007BFF;
+    --button-primary-text: #FFFFFF;
+    --button-primary-hover: #0056B3;
+    --button-primary-disabled: #A9C9FF;
+    
+    /* Main Background & Layout */
+    --main-background: #F8F9FA;
+    --card-background: #FFFFFF;
+    --section-divider: #E0E0E0;
+    --shadow-color: rgba(0,0,0,0.08);
+
+    /* Support Page Colors */
+    --support-hero-start: #08111F;
+    --support-hero-mid: #0F172A;
+    --support-hero-end: #1D4ED8;
+    --support-hero-glow: rgba(255, 255, 255, 0.16);
+    --support-hero-accent: rgba(251, 191, 36, 0.18);
+    --support-link: #2563EB;
+    --support-link-hover: #1D4ED8;
+
+}
+
+/* Hide scrollbars globally */
+::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+* {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+}
+
+body, html {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+}
+
+body::-webkit-scrollbar, html::-webkit-scrollbar {
+    display: none !important;
+}
+
+/* Scoped utilities: allow scrollbars where needed despite global hide rules */
+.show-scrollbar {
+    scrollbar-width: thin !important;
+    -ms-overflow-style: auto !important;
+}
+
+.show-scrollbar::-webkit-scrollbar {
+    display: block !important;
+    width: 10px !important;
+    height: 10px !important;
+}
+
+.show-scrollbar::-webkit-scrollbar-track {
+    background: #e5e7eb !important;
+    border-radius: 9999px !important;
+}
+
+.show-scrollbar::-webkit-scrollbar-thumb {
+    background: #9ca3af !important;
+    border-radius: 9999px !important;
+}
+
+.show-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #6b7280 !important;
+}
